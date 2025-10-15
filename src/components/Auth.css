@@ -1,0 +1,78 @@
+/* Full-page centered auth */
+.auth-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  width: 100%;
+}
+
+/* Card style */
+.auth-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Titles */
+.auth-card h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Form inputs */
+.auth-card input {
+  width: 90%;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.auth-card button {
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #667eea;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-card button:hover {
+  background: #5563c1;
+}
+
+/* Error messages */
+.auth-card .error {
+  margin-top: 0.5rem;
+  color: #e74c3c;
+  font-size: 0.9rem;
+}
+
+/* Switch link */
+.auth-card .switch-link {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.auth-card .switch-link a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.auth-card .switch-link a:hover {
+  text-decoration: underline;
+}
